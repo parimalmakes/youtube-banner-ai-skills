@@ -20,10 +20,10 @@ I generated these banners using the templates in this repo. Every logo, title, h
 | ![Content Creator: Frame & Story](examples/content-creator-frame-story.png) | ![Gamer: Apex Pixel](examples/gamer-apex-pixel.png) |
 | **FRAME & STORY** (`@FrameAndStory`) | **APEX PIXEL** (`STREAMS. CLIPS. GG.`) |
 
-| Master Template Showcase |
-| :---: |
-| ![Nexus Creative: Tech, Design, Future](examples/nexus-creative-banner.png) |
-| **NEXUS CREATIVE** (`TECH • DESIGN • FUTURE`) |
+| Master Template Showcase | Shorts & Variety |
+| :---: | :---: |
+| ![Nexus Creative: Tech, Design, Future](examples/nexus-creative-banner.png) | ![Whatever Minutes: Shorts, Ideas, Fun](examples/content-whatever-minutes.png) |
+| **NEXUS CREATIVE** (`TECH • DESIGN • FUTURE`) | **WHATEVER MINUTES** (`SHORTS. IDEAS. FUN.`) |
 
 **Want the exact prompts behind each banner?** Check out [`EXAMPLES.md`](EXAMPLES.md).
 
