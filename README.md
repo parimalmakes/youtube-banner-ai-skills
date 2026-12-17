@@ -6,6 +6,18 @@ Open-source prompt templates and drop-in AI agent skills for generating YouTube 
 
 ---
 
+## Featured Showcase: WHATEVER MINUTES
+
+<p align="center">
+  <img src="examples/content-whatever-minutes.png" alt="Whatever Minutes: Shorts, Ideas, Fun" width="100%" />
+</p>
+
+<p align="center">
+  <strong>WHATEVER MINUTES</strong> (<code>SHORTS. IDEAS. FUN.</code>) — Generated with the Master Safe-Zone Template so the stopwatch emblem, comic lettering, subscribe badge, and tagline stay centered and uncropped on every screen.
+</p>
+
+---
+
 ## Live Test Results
 
 I generated these banners using the templates in this repo. Every logo, title, handle, and tagline sits cleanly inside the central `1546 × 423 px` safe strip. The outer edges only hold decorative background textures.
@@ -20,10 +32,10 @@ I generated these banners using the templates in this repo. Every logo, title, h
 | ![Content Creator: Frame & Story](examples/content-creator-frame-story.png) | ![Gamer: Apex Pixel](examples/gamer-apex-pixel.png) |
 | **FRAME & STORY** (`@FrameAndStory`) | **APEX PIXEL** (`STREAMS. CLIPS. GG.`) |
 
-| Master Template Showcase | Shorts & Variety |
-| :---: | :---: |
-| ![Nexus Creative: Tech, Design, Future](examples/nexus-creative-banner.png) | ![Whatever Minutes: Shorts, Ideas, Fun](examples/content-whatever-minutes.png) |
-| **NEXUS CREATIVE** (`TECH • DESIGN • FUTURE`) | **WHATEVER MINUTES** (`SHORTS. IDEAS. FUN.`) |
+| Master Template Showcase |
+| :---: |
+| ![Nexus Creative: Tech, Design, Future](examples/nexus-creative-banner.png) |
+| **NEXUS CREATIVE** (`TECH • DESIGN • FUTURE`) |
 
 **Want the exact prompts behind each banner?** Check out [`EXAMPLES.md`](EXAMPLES.md).
 
