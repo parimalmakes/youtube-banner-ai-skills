@@ -13,7 +13,7 @@ Open-source prompt templates and drop-in AI agent skills for generating YouTube 
 </p>
 
 <p align="center">
-  <strong>WHATEVER MINUTES</strong> (<code>SHORTS. IDEAS. FUN.</code>) — Generated with the Master Safe-Zone Template so the stopwatch emblem, comic lettering, subscribe badge, and tagline stay centered and uncropped on every screen.
+  <strong>WHATEVER MINUTES</strong> (<code>SHORTS. IDEAS. FUN.</code>). Built with the Master Safe-Zone Template so the stopwatch icon, title, subscribe badge, and tagline stay centered and uncropped on every screen.
 </p>
 
 ---
